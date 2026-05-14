@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Weather App</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <div class="search-box">
+            <input type="text" id="city" placeholder="Enter city name">
+            <button id="searchBtn">
+            <i class="fa-solid fa-magnifying-glass" > 
+            
+            </i>
+            </button>
+        </div>
+        <div class="weather-box">
+            <img id="weathericon" src="wicone.webp" alt="">
+            <h1 id="temp">0°C </h1>
+            <h2 id="cityName">City Name</h2>
+            <p id="weatherText">Weather</p>
+            <div class="details">
+            <div class="card">
+                <i class="fa-solid fa-water"></i>
+                <p>Humidity</p>
+                <h3 id="humidity">0%</h3>
+            </div>
+            <div class="card">
+                <i class="fa-solid fa-wind"></i>
+                <p>Wind</p>
+                <h3 id="wind">0 km/h</h3>
+                </div>
+                <div class="card">
+                <i class="fa-solid fa-cloud"></i>
+                <p>Cloud</p>
+                <h3 id="cloud">0%</h3>
+                </div>
+                
+                
+            
+         </div>
+
+        </div>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
